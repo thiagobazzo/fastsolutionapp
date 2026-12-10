@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato | FastSolutionApp</title>
+<meta name="claude:search" content="Site da FastSolutionApp, empresa de tecnologia sob medida, dividido em páginas: início, produtos (robô de vendas e atendimento, força de vendas), case do robô, método e contato. Layout minimalista de inspiração nórdica em verde-petróleo e verde-limão, com transição de tela animada com o símbolo da marca.">
+<meta name="description" content="Peça um orçamento à FastSolutionApp: contato@fastsolutionapp.com.br.">
+<meta property="og:title" content="Contato | FastSolutionApp">
+<meta property="og:description" content="Peça um orçamento à FastSolutionApp: contato@fastsolutionapp.com.br.">
+<meta property="og:image" content="https://fastsolutionapp.com.br/assets/Compartilhamento.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#103B43">
+<link rel="icon" type="image/svg+xml" href="assets/Favicon-64.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/Favicon-32.png">
+<link rel="apple-touch-icon" href="assets/Favicon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="wipe" aria-hidden="true"><svg viewBox="0 0 100 100"><path class="l" fill="#C6F34A" d="M23 0H65V26Q65 31 60 31H49Q43 31 43 37V56Q43 61 38 61H24Q18 61 18 67V99Q0 96 0 77V23Q0 0 23 0Z"/><path class="r" fill="#F4F7F2" d="M73 0H77Q100 0 100 23V77Q100 100 77 100H26V74Q26 69 31 69H45Q51 69 51 63V44Q51 39 56 39H67Q73 39 73 33Z"/></svg></div>
+<nav><div class="wrap">
+  <a class="logo" href="index.html" aria-label="FastSolutionApp, início"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#C6F34A" d="M23 0H65V26Q65 31 60 31H49Q43 31 43 37V56Q43 61 38 61H24Q18 61 18 67V99Q0 96 0 77V23Q0 0 23 0Z"/><path fill="currentColor" d="M73 0H77Q100 0 100 23V77Q100 100 77 100H26V74Q26 69 31 69H45Q51 69 51 63V44Q51 39 56 39H67Q73 39 73 33Z"/></svg>FastSolutionApp</a>
+  <div class="links"><a href="produtos.html">Produtos</a><a href="case.html">Case</a><a href="metodo.html">Método</a></div>
+  <a class="btn pri sm" href="contato.html">Orçamento</a>
+</div></nav>
+<main>
+<section class="contact" style="padding-top:clamp(48px,7vw,104px)"><div class="wrap">
+  <div>
+    <a class="crumb" href="index.html" style="display:inline-flex;margin-bottom:28px;color:var(--mute);text-decoration:none;font-size:14px">← Início</a>
+    <h1 style="font-size:clamp(44px,6.5vw,88px)">Vamos conversar.</h1>
+    <p class="sub" style="margin-top:24px">Conte o que você precisa. Respondemos com escopo, prazo e investimento.</p>
+    <a class="mail" href="mailto:contato@fastsolutionapp.com.br">contato@fastsolutionapp.com.br</a>
+  </div>
+  <form id="f" novalidate>
+    <div class="row">
+      <label for="nome">Nome<input id="nome" name="nome" autocomplete="name" required></label>
+      <label for="email">E-mail<input id="email" name="email" type="email" autocomplete="email" required></label>
+    </div>
+    <div class="row">
+      <label for="empresa">Empresa<input id="empresa" name="empresa" autocomplete="organization"></label>
+      <label for="whats">WhatsApp<input id="whats" name="whats" type="tel" autocomplete="tel"></label>
+    </div>
+    <fieldset><legend>Interesse</legend><div class="chips">
+      <label><input type="checkbox" name="int" value="Robô de Vendas e Atendimento" id="int-robo">Robô de Vendas e Atendimento</label>
+      <label><input type="checkbox" name="int" value="Força de Vendas" id="int-forca">Força de Vendas</label>
+      <label><input type="checkbox" name="int" value="Sistema sob medida" id="int-outro">Sistema sob medida</label>
+    </div></fieldset>
+    <label for="msg">Mensagem<textarea id="msg" name="msg"></textarea></label>
+    <p class="err" id="err" role="alert"></p>
+    <div><button class="btn pri" type="submit">Enviar pedido</button></div>
+    <div class="done" id="done" aria-live="polite">
+      <h3>Quase lá: envie o seu pedido</h3>
+      <pre id="sum"></pre>
+      <div class="acts"><a class="btn pri sm" id="mail" href="mailto:contato@fastsolutionapp.com.br">Enviar por e-mail</a><button class="btn ghost sm" type="button" id="copy">Copiar resumo</button></div>
+    </div>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <span>FastSolutionApp · Tecnologia sob medida</span>
+  <span><a href="mailto:contato@fastsolutionapp.com.br">contato@fastsolutionapp.com.br</a> · © <span id="yr"></span></span>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
