@@ -4,327 +4,217 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FastSolutionApp | Tecnologia sob medida</title>
-<meta name="claude:search" content="Site institucional da FastSolutionApp, empresa de tecnologia sob medida. Apresenta o Robô de Vendas e Atendimento e a Força de Vendas, um case do robô em desenvolvimento, o processo de trabalho e um formulário de orçamento. Visual em verde-petróleo e verde-limão, estilo landing page de software.">
-<link rel="icon" type="image/svg+xml" href="assets/Favicon-64.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/Favicon-32.png">
-<link rel="apple-touch-icon" href="assets/Favicon-64.png">
-<meta name="description" content="FastSolutionApp: tecnologia sob medida. Robôs de vendas e atendimento, força de vendas e sistemas sob medida, com entrega rápida e 100% personalizáveis.">
+<meta name="claude:search" content="Site institucional da FastSolutionApp, empresa de tecnologia sob medida. Apresenta o Robô de Vendas e Atendimento e a Força de Vendas, um case do robô em desenvolvimento, o método de trabalho e um formulário de orçamento. Layout minimalista de inspiração nórdica, com muito espaço em branco, tipografia grande e verde-petróleo com verde-limão.">
+<meta name="description" content="FastSolutionApp: tecnologia sob medida. Robôs de vendas e atendimento, força de vendas e sistemas personalizados, entregues rápido.">
 <meta property="og:title" content="FastSolutionApp | Tecnologia sob medida">
-<meta property="og:description" content="Robôs de vendas e atendimento, força de vendas e sistemas sob medida, com entrega rápida e 100% personalizáveis.">
+<meta property="og:description" content="Robôs de vendas e atendimento, força de vendas e sistemas personalizados, entregues rápido.">
 <meta property="og:image" content="https://fastsolutionapp.com.br/assets/Compartilhamento.png">
 <meta property="og:url" content="https://fastsolutionapp.com.br/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#103B43">
+<link rel="icon" type="image/svg+xml" href="assets/Favicon-64.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/Favicon-32.png">
+<link rel="apple-touch-icon" href="assets/Favicon-64.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: site de empresa de tecnologia, confiante e direto
-   IDEA um painel de lançamento: produtos saindo em alta velocidade, rastros de luz
-   PICTURE chat do robô, painel de vendas e aviso de lead encaminhado avançando sobre rastros de velocidade
-   COLOUR mar profundo #103B43, céu #9fd8cf, branco, rosa sinal #C6F34A
-   TYPE Inter (marca)
-   LAYOUT laptop: título no alto à esquerda, cena larga embaixo; celular: título, cena, botões */
-:root{color-scheme:light dark;--bg:#103B43;--deep:#0b2c32;--ink:#F4F7F2;--soft:#c5d6d3;--sky:#9fd8cf;--pink:#C6F34A;--panel:#164b55;--line:#1f5a64;--paper:light-dark(#F4F7F2,#0c2c4d);--pink-ink:light-dark(#103B43,#C6F34A)}
-:root[data-theme=light]{color-scheme:light;--paper:#F4F7F2;--pink-ink:#103B43}
-:root[data-theme=dark]{color-scheme:dark;--paper:#0c2c4d;--pink-ink:#C6F34A}
+/* VOICE calmo e confiante, poucas palavras
+   IDEA estúdio nórdico: grade rígida, muito ar, tipografia faz a hierarquia
+   PICTURE o símbolo da marca em grande, num bloco petróleo, com um aviso de lead
+   COLOUR off-white #F4F7F2, petróleo #103B43, limão #C6F34A só para ações
+   TYPE Inter 300 grande + Inter
+   LAYOUT laptop: título à esquerda, símbolo à direita; seções em grade de 12; celular empilha */
+:root{color-scheme:light dark;--bg:light-dark(#F4F7F2,#0b2328);--ink:light-dark(#103B43,#F4F7F2);--mute:light-dark(#4d6a6f,#a9c0bd);--line:light-dark(#d6e0da,#1f4a52);--card:light-dark(#ffffff,#103B43);--teal:#103B43;--lime:#C6F34A;--off:#F4F7F2}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-h1,h2,h3{margin:0;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
-h1{font-weight:300;font-size:clamp(40px,6.4vw,76px)}
-h1 b{font-weight:800}
-h2{font-weight:300;font-size:clamp(32px,4.2vw,52px)}
-h3{font-weight:800;font-size:22px;line-height:1.2}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,20px)}
+section{padding:clamp(72px,10vw,140px) 0}
+h1,h2,h3{margin:0;font-weight:300;letter-spacing:-.03em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(48px,8vw,104px)}
+h2{font-size:clamp(36px,5vw,64px)}
+h3{font-size:24px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
 p{margin:0}
-.lead{font-size:clamp(17px,1.6vw,20px);color:var(--soft);max-width:36em}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px max(5vw,16px)}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;margin-right:auto}
-.logo svg{width:34px;height:34px}
-.links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}
-.links a{text-decoration:none;color:var(--soft);padding:8px 0}
-.links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px/1 inherit;font-family:inherit;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s}
+.sub{font-size:clamp(18px,1.7vw,21px);color:var(--mute);max-width:30em}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px/1 "Inter",sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
-.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
-.btn.pri{background:var(--pink);color:#103B43}
-.btn.sec{border-color:var(--sky);color:var(--sky);background:none}
-.btn.sm{min-height:40px;padding:0 18px;font-size:15px}
-.hero{padding-bottom:0;background:radial-gradient(120% 80% at 80% 0%,#1a5560 0%,var(--bg) 60%)}
-.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
-.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.hero .side{display:grid;gap:14px;color:var(--soft);font-size:16px;border-left:2px solid var(--line);padding-left:20px}
-.hero .side b{color:var(--ink);display:block;font-size:18px}
-.scene{position:relative;height:clamp(300px,38vw,470px);margin-top:36px}
-.scene>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.streak{animation:run 2.4s linear infinite}
-@keyframes run{from{transform:translateX(0)}to{transform:translateX(-240px)}}
-@media(prefers-reduced-motion:reduce){.streak{animation:none}.btn{transition:none}html{scroll-behavior:auto}}
-.light{background:var(--paper);color:light-dark(#103B43,#fff)}
-.light .lead{color:light-dark(#3d5a5f,#c5d6d3)}
-.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:40px}
-.prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.card{background:light-dark(#fff,#103B43);border:1px solid light-dark(#d3ddd6,#1f5a64);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.card .art{height:190px;background:var(--bg);position:relative}
-.card .art svg{position:absolute;inset:0;width:100%;height:100%}
-.card .body{padding:24px;display:flex;flex-direction:column;gap:14px;flex:1}
-.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:light-dark(#e6f7b8,#24525a);color:var(--pink-ink)}
-.card p{color:light-dark(#3d5a5f,#c5d6d3);font-size:16px}
-.card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}
-.card li{display:flex;gap:10px}
-.card li::before{content:"";flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:var(--pink);transform:rotate(45deg)}
-.card .btn{margin-top:auto;align-self:flex-start}
-.card .btn.sec{border-color:light-dark(#103B43,#9fd8cf);color:light-dark(#103B43,#9fd8cf)}
-.case{background:var(--deep)}
-.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.cgrid>div{background:var(--panel);border-radius:16px;padding:24px;display:grid;gap:10px;align-content:start}
-.cgrid p,.cgrid li{color:var(--soft);font-size:16px}
-.cgrid ul{margin:0;padding-left:18px;display:grid;gap:6px}
-.cstat{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px;padding:20px 24px;border:1px solid var(--line);border-radius:16px}
-.cstat p{flex:1 1 280px;color:var(--soft)}
-.cstat .tag{background:#24525a;color:#C6F34A}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative;margin-top:8px}
-.step{padding:28px 24px 0 0;position:relative}
-.step::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--sky),color-mix(in srgb,var(--sky) 25%,transparent))}
-.step .dot{position:absolute;top:-8px;left:0;width:20px;height:20px;border-radius:50%;background:var(--bg);border:4px solid var(--sky)}
-.step h3{margin:6px 0 10px}
-.step p{color:var(--soft);font-size:16px}
-.diff{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px}
-.diff div{background:var(--panel);border-radius:16px;padding:24px}
-.diff svg{width:44px;height:44px;margin-bottom:14px}
-.diff p{color:var(--soft);font-size:16px;margin-top:8px}
-.contact{background:var(--deep)}
-.contact .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px}
-.contact .info{display:grid;gap:20px;align-content:start}
-.contact .info p{color:var(--soft)}
-form{background:var(--panel);border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-label{display:grid;gap:6px;font-size:15px;font-weight:600}
-input,select,textarea{font:16px/1.4 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1px solid #2b6b75;border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
-textarea{min-height:120px;resize:vertical}
+.btn.pri{background:var(--lime);color:var(--teal)}
+.btn.ghost{border-color:var(--ink);color:var(--ink);background:none}
+.btn.sm{min-height:44px;padding:0 20px;font-size:15px}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px)}
+nav .wrap{display:flex;align-items:center;gap:12px 32px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;text-decoration:none;margin-right:auto;letter-spacing:-.01em}
+.logo svg{width:30px;height:30px}
+.links{display:flex;gap:28px;font-size:15px}
+.links a{text-decoration:none;color:var(--mute)}
+.links a:hover{color:var(--ink)}
+.hero{padding-top:clamp(40px,6vw,88px)}
+.hero .wrap.split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.hero .sub{margin-top:28px}
+.mark{position:relative;aspect-ratio:1;background:var(--teal);border-radius:28px;display:grid;place-items:center;overflow:hidden}
+.mark>svg{width:48%;height:auto;margin-bottom:14%}
+.ping{position:absolute;left:7%;bottom:7%;display:flex;align-items:center;gap:12px;background:var(--off);color:var(--teal);border-radius:14px;padding:12px 16px;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.18);animation:up .8s .3s}
+.ping b{display:block;font-size:15px}
+.ping i{width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px color-mix(in srgb,var(--lime) 35%,transparent)}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.ping{animation:none}.btn{transition:none}html{scroll-behavior:auto}}
+.words{display:flex;flex-wrap:wrap;gap:8px 48px;margin-top:clamp(56px,8vw,104px);padding-top:28px;border-top:1px solid var(--line);font-size:clamp(18px,2vw,24px);font-weight:300}
+.words span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--lime);margin-right:14px;vertical-align:middle}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+.prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.prod{background:var(--card);border-radius:24px;padding:clamp(28px,3.5vw,44px);display:grid;gap:20px;align-content:start;border:1px solid var(--line)}
+.prod .ic{width:56px;height:56px;border-radius:16px;background:var(--lime);display:grid;place-items:center}
+.prod .ic svg{width:28px;height:28px}
+.prod p{color:var(--mute);font-size:18px;max-width:24em}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line)}
+.prod .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.soon{font-size:13px;color:var(--mute)}
+.case{background:var(--teal);color:var(--off)}
+.case .sub{color:#a9c0bd}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #2b5c64}
+.kpis div{padding:32px 24px 0 0}
+.kpis b{display:block;font-size:clamp(36px,4.4vw,56px);font-weight:300;letter-spacing:-.03em;color:var(--lime);line-height:1}
+.kpis span{display:block;margin-top:12px;color:#c9d8d5}
+.case .note{margin-top:48px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;color:#a9c0bd;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.steps div{border-top:2px solid var(--ink);padding-top:20px}
+
+.steps p{color:var(--mute);margin-top:8px;font-size:16px}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,96px)}
+.contact .mail{display:inline-block;margin-top:28px;font-size:clamp(18px,1.8vw,22px);font-weight:600;text-decoration-color:var(--lime);text-decoration-thickness:3px;text-underline-offset:6px;overflow-wrap:anywhere}
+form{display:grid;gap:20px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+label{display:grid;gap:8px;font-size:14px;color:var(--mute)}
+input,textarea{font:17px/1.4 "Inter",sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:1.5px solid var(--line);padding:10px 0;min-height:48px;width:100%;border-radius:0}
+input:focus,textarea:focus{border-bottom-color:var(--ink);outline:none}
+textarea{min-height:96px;resize:vertical}
+fieldset{border:0;margin:0;padding:0}
+legend{font-size:14px;color:var(--mute);margin-bottom:10px;padding:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips label{display:flex;align-items:center;gap:8px;font-weight:400;background:var(--bg);border:1px solid #2b6b75;border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer}
-.chips input{width:18px;height:18px;min-height:0;accent-color:var(--pink)}
-.err{color:#ffd166;font-size:14px;min-height:1em}
-.done{display:none;gap:14px}
+.chips label{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:15px;border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer}
+.chips input{width:16px;height:16px;min-height:0;accent-color:var(--teal)}
+.err{color:#c0392b;font-size:14px;min-height:1em}
+.done{display:none;gap:14px;padding:24px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
 .done.on{display:grid}
-.done pre{white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:14px;font:14px/1.5 ui-monospace,Menlo,monospace;margin:0;overflow-wrap:anywhere}
-.note{font-size:13px;color:var(--soft)}
-footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);font-size:15px;color:var(--soft)}
+.done pre{white-space:pre-wrap;margin:0;font:14px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;color:var(--mute)}
+.done .acts{display:flex;flex-wrap:wrap;gap:10px}
+footer{padding:40px 0;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
-@media(max-width:900px){.prods{grid-template-columns:minmax(0,1fr)}.card{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.card .art{height:auto;min-height:220px}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}.contact .grid,.head{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:720px){.hero .top{grid-template-columns:minmax(0,1fr)}.diff,.cgrid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.links{display:none}.card{display:flex}.card .art{height:180px;min-height:0}.steps{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.scene{height:300px}}
+@media(max-width:900px){.hero .wrap.split,.top,.contact .wrap{grid-template-columns:minmax(0,1fr)}.mark{max-width:440px;width:100%}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}}
+@media(max-width:700px){.links{display:none}.prods,.kpis,.row{grid-template-columns:minmax(0,1fr)}.kpis div{padding:28px 0 0}.steps{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#inicio" aria-label="FastSolutionApp, início">
-    <svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#C6F34A" d="M23 0H65V26Q65 31 60 31H49Q43 31 43 37V56Q43 61 38 61H24Q18 61 18 67V99Q0 96 0 77V23Q0 0 23 0Z"/><path fill="#F4F7F2" d="M73 0H77Q100 0 100 23V77Q100 100 77 100H26V74Q26 69 31 69H45Q51 69 51 63V44Q51 39 56 39H67Q73 39 73 33Z"/></svg>
+    <svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#C6F34A" d="M23 0H65V26Q65 31 60 31H49Q43 31 43 37V56Q43 61 38 61H24Q18 61 18 67V99Q0 96 0 77V23Q0 0 23 0Z"/><path fill="currentColor" d="M73 0H77Q100 0 100 23V77Q100 100 77 100H26V74Q26 69 31 69H45Q51 69 51 63V44Q51 39 56 39H67Q73 39 73 33Z"/></svg>
     FastSolutionApp
   </a>
-  <div class="links"><a href="#produtos">Produtos</a><a href="#case">Case</a><a href="#como">Como trabalhamos</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a></div>
-  <a class="btn pri sm" href="#contato">Pedir orçamento</a>
+  <div class="links"><a href="#produtos">Produtos</a><a href="#case">Case</a><a href="#metodo">Método</a></div>
+  <a class="btn pri sm" href="#contato">Orçamento</a>
 </div></nav>
 
-<header class="band hero" id="inicio"><div class="wrap">
-  <div class="top">
-    <div>
-      <h1>Tecnologia sob medida, <b>na velocidade do seu negócio.</b></h1>
-      <p class="lead" style="margin-top:20px">A FastSolutionApp cria sistemas, robôs e aplicativos com entrega rápida, qualidade de produto e cada detalhe 100% personalizável para a sua empresa.</p>
-      <div class="acts"><a class="btn pri" href="#contato">Quero um orçamento</a><a class="btn sec" href="#produtos">Ver produtos</a></div>
-    </div>
-    <div class="side">
-      <span><b>Rápido</b>Entregas curtas e frequentes, você vê o sistema funcionando desde o começo.</span>
-      <span><b>Com qualidade</b>Código bem feito, testado e pronto para crescer.</span>
-      <span><b>100% personalizável</b>Fluxos, telas e integrações do jeito que a sua operação funciona.</span>
-    </div>
+<header class="hero" id="inicio"><div class="wrap split">
+  <div>
+    <h1>Tecnologia sob medida.</h1>
+    <p class="sub">Robôs de vendas, atendimento e sistemas personalizados. Entregues rápido.</p>
+    <div class="acts"><a class="btn pri" href="#contato">Pedir orçamento</a><a class="btn ghost" href="#produtos">Ver produtos</a></div>
   </div>
-  <div class="scene" aria-label="Ilustração: três telas dos produtos avançando sobre rastros de velocidade">
-    <svg id="scene" viewBox="0 0 1240 470" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-      <defs>
-        <linearGradient id="trail" x1="0" x2="1"><stop offset="0" stop-color="#9fd8cf" stop-opacity="0"/><stop offset="1" stop-color="#9fd8cf" stop-opacity=".9"/></linearGradient>
-        <linearGradient id="trailP" x1="0" x2="1"><stop offset="0" stop-color="#C6F34A" stop-opacity="0"/><stop offset="1" stop-color="#C6F34A"/></linearGradient>
-        <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b5662"/><stop offset="1" stop-color="#123f48"/></linearGradient>
-        <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14444d"/><stop offset="1" stop-color="#103B43"/></linearGradient>
-      </defs>
-      <rect y="380" width="1240" height="90" fill="url(#floor)"/>
-      <g id="streaks"></g>
-      <!-- painel força de vendas (tablet) -->
-      <g transform="translate(330 70)">
-        <ellipse cx="270" cy="318" rx="270" ry="16" fill="#071c1f" opacity=".7"/>
-        <rect width="540" height="300" rx="22" fill="#0a2529"/>
-        <rect x="12" y="12" width="516" height="276" rx="14" fill="url(#glass)"/>
-        <rect x="12" y="12" width="516" height="2" fill="#9fd8cf" opacity=".5"/>
-        <text x="36" y="50" fill="#fff" font-size="18" font-weight="800" font-family="Inter,sans-serif">Força de vendas</text>
-        <text x="36" y="74" fill="#9fd8cf" font-size="14" font-family="Inter,sans-serif">Funil da equipe</text>
-        <g id="funnel"></g>
-        <g transform="translate(330 96)">
-          <rect width="170" height="168" rx="12" fill="#103B43"/>
-          <text x="16" y="28" fill="#c5d6d3" font-size="13" font-family="Inter,sans-serif">Próximas visitas</text>
-          <g id="visits"></g>
-        </g>
-      </g>
-      <!-- celular robô -->
-      <g transform="translate(150 120)">
-        <ellipse cx="105" cy="300" rx="110" ry="12" fill="#071c1f" opacity=".7"/>
-        <rect width="210" height="290" rx="30" fill="#0a2529"/>
-        <rect x="10" y="10" width="190" height="270" rx="22" fill="#F4F7F2"/>
-        <rect x="10" y="10" width="190" height="46" rx="22" fill="#103B43"/><rect x="10" y="34" width="190" height="22" fill="#103B43"/>
-        <circle cx="36" cy="34" r="12" fill="#C6F34A"/><path d="M31 34h10M36 29v10" stroke="#103B43" stroke-width="2.4" stroke-linecap="round"/>
-        <text x="56" y="39" fill="#fff" font-size="14" font-weight="600" font-family="Inter,sans-serif">Robô de atendimento</text>
-        <g font-family="Inter,sans-serif" font-size="12">
-          <rect x="70" y="70" width="118" height="34" rx="12" fill="#9fd8cf"/><text x="80" y="92" fill="#103B43">Vocês entregam hoje?</text>
-          <rect x="22" y="114" width="150" height="50" rx="12" fill="#e4ebe6"/><text x="32" y="134" fill="#103B43">Sim! Pedidos até 16h</text><text x="32" y="152" fill="#103B43">saem no mesmo dia.</text>
-          <rect x="22" y="174" width="128" height="34" rx="12" fill="#e4ebe6"/><text x="32" y="196" fill="#103B43">Quer ver o catálogo?</text>
-          <rect x="22" y="218" width="70" height="28" rx="14" fill="#C6F34A"/><text x="36" y="237" fill="#103B43" font-weight="600">Ver agora</text>
-          <rect x="98" y="218" width="88" height="28" rx="14" fill="none" stroke="#103B43"/><text x="108" y="237" fill="#103B43">Falar c/ time</text>
-        </g>
-      </g>
-      <!-- aviso de passagem robô -> vendedor -->
-      <g transform="translate(905 150)" font-family="Inter,sans-serif">
-        <ellipse cx="110" cy="214" rx="112" ry="10" fill="#071c1f" opacity=".7"/>
-        <rect width="220" height="200" rx="18" fill="#F4F7F2"/>
-        <rect width="220" height="52" rx="18" fill="#C6F34A"/><rect y="34" width="220" height="18" fill="#C6F34A"/>
-        <text x="18" y="32" fill="#103B43" font-size="14" font-weight="800">Lead qualificado</text>
-        <text x="18" y="80" fill="#3d5a5f" font-size="12">Robô de atendimento</text>
-        <text x="18" y="100" fill="#103B43" font-size="14" font-weight="600">Pedido de catálogo</text>
-        <text x="18" y="118" fill="#103B43" font-size="14" font-weight="600">+ entrega no mesmo dia</text>
-        <path d="M18 136h184" stroke="#d3ddd6"/>
-        <text x="18" y="160" fill="#3d5a5f" font-size="12">Encaminhado para</text>
-        <text x="18" y="180" fill="#103B43" font-size="14" font-weight="800">Equipe de vendas</text>
-        <circle cx="190" cy="174" r="12" fill="#103B43"/><path d="M184 174h12m-5-5 5 5-5 5" stroke="#C6F34A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      </g>
-    </svg>
+  <div class="mark" aria-hidden="true">
+    <svg viewBox="0 0 100 100"><path fill="#C6F34A" d="M23 0H65V26Q65 31 60 31H49Q43 31 43 37V56Q43 61 38 61H24Q18 61 18 67V99Q0 96 0 77V23Q0 0 23 0Z"/><path fill="#F4F7F2" d="M73 0H77Q100 0 100 23V77Q100 100 77 100H26V74Q26 69 31 69H45Q51 69 51 63V44Q51 39 56 39H67Q73 39 73 33Z"/></svg>
+    <div class="ping"><i></i><span><b>Lead qualificado</b>Encaminhado para vendas</span></div>
   </div>
-</div></header>
+</div>
+<div class="wrap"><div class="words"><span>Rápido</span><span>Com qualidade</span><span>100% personalizável</span></div></div>
+</header>
 
-<section class="band light" id="produtos"><div class="wrap">
-  <div class="head">
-    <h2>Nossos produtos</h2>
-    <p class="lead">Soluções prontas para adaptar ao seu negócio. Os dois produtos estão em desenvolvimento ativo e podem ser personalizados desde já para a sua empresa.</p>
-  </div>
+<section id="produtos"><div class="wrap">
+  <div class="top"><h2>Produtos</h2><p class="sub">Prontos para adaptar ao seu negócio.</p></div>
   <div class="prods" id="prods"></div>
 </div></section>
 
-<section class="band case" id="case"><div class="wrap">
-  <div class="head">
-    <h2>Case: nosso robô de atendimento</h2>
-    <p class="lead">Estamos construindo o nosso próprio Robô de Vendas e Atendimento com o mesmo método que usamos para clientes. Ele é o nosso case: você acompanha cada etapa até a operação.</p>
+<section class="case" id="case"><div class="wrap">
+  <div class="top"><h2>Case: nosso robô de atendimento</h2><p class="sub">Estamos construindo o nosso próprio robô, com o mesmo método que usamos para clientes.</p></div>
+  <div class="kpis">
+    <div><b>Em breve</b><span>Tempo até a primeira resposta</span></div>
+    <div><b>Em breve</b><span>Conversas resolvidas sem atendente</span></div>
+    <div><b>Em breve</b><span>Leads encaminhados para vendas</span></div>
   </div>
-  <div class="cgrid">
-    <div><h3>O desafio</h3><p>Clientes chegam a qualquer hora pelo WhatsApp e outros canais. Responder rápido, com a linguagem da marca, sem deixar nenhuma venda escapar, exige gente disponível o tempo todo.</p></div>
-    <div><h3>A solução</h3><p>Um robô treinado com o catálogo e as regras da empresa, que tira dúvidas, apresenta produtos, qualifica o interesse e passa a conversa para o vendedor certo, com o resumo pronto.</p></div>
-    <div><h3>O que vamos medir</h3><ul><li>Tempo até a primeira resposta</li><li>Conversas resolvidas sem atendente</li><li>Leads encaminhados para vendas</li></ul></div>
-  </div>
-  <div class="cstat"><span class="tag">Case em andamento</span><p>O robô está em desenvolvimento. Vamos publicar aqui os resultados reais assim que ele entrar em operação.</p><a class="btn pri sm" href="#contato" data-p="robo">Quero um robô assim</a></div>
+  <div class="note"><span>Case em andamento. Os resultados reais entram aqui quando o robô estiver em operação.</span><a class="btn pri sm" href="#contato" data-p="robo">Quero um robô assim</a></div>
 </div></section>
 
-<section class="band" id="como"><div class="wrap">
-  <div class="head">
-    <h2>Como trabalhamos</h2>
-    <p class="lead">Ciclos curtos para você ver resultado cedo e ajustar o rumo sem perder tempo.</p>
-  </div>
+<section id="metodo"><div class="wrap">
+  <div class="top"><h2>Método</h2><p class="sub">Ciclos curtos. Você vê funcionando desde o começo.</p></div>
   <div class="steps" id="steps"></div>
-  <div class="diff" id="diferenciais"></div>
 </div></section>
 
-<section class="band contact" id="contato"><div class="wrap grid">
-  <div class="info">
-    <h2>Vamos montar a sua solução</h2>
-    <p class="lead">Conte o que você precisa. Respondemos com uma proposta de escopo, prazo e investimento.</p>
-    <p>Pode ser um dos nossos produtos adaptado ao seu negócio ou um sistema totalmente novo, criado do zero.</p>
+<section class="contact" id="contato"><div class="wrap">
+  <div>
+    <h2>Vamos conversar.</h2>
+    <p class="sub" style="margin-top:24px">Conte o que você precisa. Respondemos com escopo, prazo e investimento.</p>
+    <a class="mail" href="mailto:contato@fastsolutionapp.com.br">contato@fastsolutionapp.com.br</a>
   </div>
   <form id="f" novalidate>
     <div class="row">
       <label for="nome">Nome<input id="nome" name="nome" autocomplete="name" required></label>
-      <label for="empresa">Empresa<input id="empresa" name="empresa" autocomplete="organization"></label>
+      <label for="email">E-mail<input id="email" name="email" type="email" autocomplete="email" required></label>
     </div>
     <div class="row">
-      <label for="email">E-mail<input id="email" name="email" type="email" autocomplete="email" required></label>
-      <label for="whats">WhatsApp<input id="whats" name="whats" type="tel" autocomplete="tel" placeholder="(11) 90000-0000"></label>
+      <label for="empresa">Empresa<input id="empresa" name="empresa" autocomplete="organization"></label>
+      <label for="whats">WhatsApp<input id="whats" name="whats" type="tel" autocomplete="tel"></label>
     </div>
-    <fieldset style="border:0;margin:0;padding:0;display:grid;gap:8px">
-      <legend style="font-size:15px;font-weight:600;margin-bottom:8px;padding:0">Interesse</legend>
-      <div class="chips" id="chips"></div>
-    </fieldset>
-    <label for="msg">O que você precisa?<textarea id="msg" name="msg" placeholder="Ex.: quero um robô que responda clientes no WhatsApp e passe os pedidos para a equipe."></textarea></label>
+    <fieldset><legend>Interesse</legend><div class="chips" id="chips"></div></fieldset>
+    <label for="msg">Mensagem<textarea id="msg" name="msg"></textarea></label>
     <p class="err" id="err" role="alert"></p>
-    <button class="btn pri" type="submit">Enviar pedido de orçamento</button>
+    <div><button class="btn pri" type="submit">Enviar pedido</button></div>
     <div class="done" id="done" aria-live="polite">
       <h3>Quase lá: envie o seu pedido</h3>
       <pre id="sum"></pre>
-      <div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn pri sm" id="mail" href="mailto:contato@fastsolutionapp.com.br">Enviar por e-mail</a><button class="btn sec sm" type="button" id="copy">Copiar resumo</button></div>
-      <p class="note">Se o e-mail não abrir, copie o resumo e envie para contato@fastsolutionapp.com.br.</p>
+      <div class="acts"><a class="btn pri sm" id="mail" href="mailto:contato@fastsolutionapp.com.br">Enviar por e-mail</a><button class="btn ghost sm" type="button" id="copy">Copiar resumo</button></div>
     </div>
-    <p class="note">Ou escreva direto para <a href="mailto:contato@fastsolutionapp.com.br">contato@fastsolutionapp.com.br</a>.</p>
   </form>
 </div></section>
 
 <footer><div class="wrap">
-  <span><b style="color:#F4F7F2">FastSolutionApp</b> · Tecnologia sob medida</span>
-  <span>© <span id="yr"></span> FastSolutionApp</span>
+  <span>FastSolutionApp · Tecnologia sob medida</span>
+  <span><a href="mailto:contato@fastsolutionapp.com.br">contato@fastsolutionapp.com.br</a> · © <span id="yr"></span></span>
 </div></footer>
 
 <script>
 {
 const prods=[
- {id:'robo',name:'Robô de Vendas e Atendimento',txt:'Um assistente que conversa com seus clientes a qualquer hora, tira dúvidas, apresenta produtos e encaminha a venda para o seu time no momento certo.',items:['Atendimento automático 24 horas','Respostas treinadas com a linguagem da sua marca','Passa a conversa para um atendente quando precisa','Integração com seus canais de mensagem'],art:'bot'},
- {id:'forca',name:'Força de Vendas',txt:'Organize a equipe comercial em um só lugar: clientes, visitas, pedidos e metas, no escritório ou na rua, pelo celular.',items:['Carteira de clientes e histórico de cada conta','Agenda de visitas e rotas','Pedidos lançados direto do celular','Acompanhamento do funil e das metas'],art:'sales'}
+ {id:'robo',name:'Robô de Vendas e Atendimento',txt:'Atende 24 horas, qualifica o cliente e passa a venda para o seu time.',tags:['WhatsApp','Linguagem da sua marca','Passa para um humano'],ic:'<path d="M4 6h16v10H9l-5 4z" fill="none" stroke="#103B43" stroke-width="2.2" stroke-linejoin="round"/><circle cx="9.5" cy="11" r="1.4" fill="#103B43"/><circle cx="14.5" cy="11" r="1.4" fill="#103B43"/>'},
+ {id:'forca',name:'Força de Vendas',txt:'Clientes, visitas, pedidos e metas da equipe, no celular.',tags:['Carteira','Rotas de visita','Funil e metas'],ic:'<path d="M4 19h16" stroke="#103B43" stroke-width="2.2" stroke-linecap="round"/><path d="M6 15l4-4 3 3 5-6" fill="none" stroke="#103B43" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'}
 ];
-const arts={
- bot:'<svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice"><circle cx="200" cy="95" r="70" fill="#1a5560"/><rect x="150" y="62" width="100" height="74" rx="22" fill="#9fd8cf"/><rect x="164" y="80" width="72" height="34" rx="12" fill="#103B43"/><circle cx="184" cy="97" r="7" fill="#C6F34A"/><circle cx="216" cy="97" r="7" fill="#C6F34A"/><path d="M200 62V44" stroke="#9fd8cf" stroke-width="5" stroke-linecap="round"/><circle cx="200" cy="40" r="7" fill="#C6F34A"/><rect x="268" y="52" width="86" height="30" rx="12" fill="#fff"/><path d="M280 67h60" stroke="#103B43" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 6"/><rect x="46" y="110" width="86" height="30" rx="12" fill="#C6F34A"/><path d="M58 125h60" stroke="#103B43" stroke-width="4" stroke-linecap="round" stroke-dasharray="20 6"/></svg>',
- sales:'<svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice"><g fill="#1a5560"><rect x="70" y="120" width="44" height="50" rx="6"/><rect x="130" y="96" width="44" height="74" rx="6"/><rect x="190" y="70" width="44" height="100" rx="6"/></g><rect x="250" y="40" width="44" height="130" rx="6" fill="#9fd8cf"/><path d="M70 110 152 84l60-26 60-30" fill="none" stroke="#C6F34A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="272" cy="28" r="9" fill="#C6F34A"/><path d="M320 60c0-14 22-14 22 0 0 14-11 26-11 26s-11-12-11-26z" fill="#fff"/><circle cx="331" cy="60" r="4" fill="#103B43"/></svg>'
-};
-const steps=[
- ['Conversa','Entendemos o seu negócio, o problema e o que precisa estar pronto primeiro.'],
- ['Protótipo','Você vê as telas e o fluxo antes do desenvolvimento pesado começar.'],
- ['Entregas rápidas','Desenvolvemos em ciclos curtos, com versões funcionando para você testar.'],
- ['Evolução','Depois do lançamento, seguimos ajustando e criando novas funções com você.']
-];
-const diffs=[
- ['Velocidade','Começamos pelo que gera valor mais cedo e entregamos em etapas, sem projetos que somem por meses.','<path d="M26 4 10 26h10l-2 14 16-22H24z" fill="#C6F34A"/>'],
- ['Qualidade','Boas práticas, testes e revisão em cada entrega, para o sistema ser estável e fácil de evoluir.','<circle cx="22" cy="22" r="18" fill="none" stroke="#9fd8cf" stroke-width="4"/><path d="m14 22 6 6 11-12" fill="none" stroke="#C6F34A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'],
- ['100% personalizável','Telas, regras, integrações e identidade visual adaptadas ao jeito que a sua empresa trabalha.','<rect x="4" y="8" width="36" height="6" rx="3" fill="#9fd8cf"/><rect x="4" y="30" width="36" height="6" rx="3" fill="#9fd8cf"/><circle cx="14" cy="11" r="6" fill="#C6F34A"/><circle cx="30" cy="33" r="6" fill="#C6F34A"/>']
-];
+const steps=[['Conversa','Entendemos o problema.'],['Protótipo','Você vê antes de construir.'],['Entregas','Versões curtas, funcionando.'],['Evolução','Ajustes contínuos com você.']];
 const $=s=>document.querySelector(s);
-$('#prods').innerHTML=prods.map(p=>`<article class="card"><div class="art">${arts[p.art]}</div><div class="body"><span class="tag">Em desenvolvimento</span><h3>${p.name}</h3><p>${p.txt}</p><ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn sec sm" href="#contato" data-p="${p.id}">Quero este produto</a></div></article>`).join('');
-$('#steps').innerHTML=steps.map(s=>`<div class="step"><span class="dot"></span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
-$('#diferenciais').innerHTML=diffs.map(d=>`<div><svg viewBox="0 0 44 44" aria-hidden="true">${d[2]}</svg><h3>${d[0]}</h3><p>${d[1]}</p></div>`).join('');
+$('#prods').innerHTML=prods.map(p=>`<article class="prod"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${p.ic}</svg></div><h3>${p.name}</h3><p>${p.txt}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div><div class="foot"><span class="soon">Em desenvolvimento</span><a class="btn ghost sm" href="#contato" data-p="${p.id}">Tenho interesse</a></div></article>`).join('');
+$('#steps').innerHTML=steps.map((s,i)=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
 const opts=[...prods.map(p=>[p.id,p.name]),['outro','Sistema sob medida']];
 $('#chips').innerHTML=opts.map(o=>`<label><input type="checkbox" name="int" value="${o[0]}" id="int-${o[0]}">${o[1]}</label>`).join('');
 document.querySelectorAll('[data-p]').forEach(a=>a.addEventListener('click',()=>{const c=$('#int-'+a.dataset.p);if(c)c.checked=true}));
-/* cena: rastros e mini telas */
-const ns='http://www.w3.org/2000/svg';
-let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
-let st='';
-for(let i=0;i<26;i++){const y=60+rnd()*330,w=120+rnd()*320,x=rnd()*1480-120,pink=rnd()<.22;st+=`<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="${w.toFixed(0)}" height="${(2+rnd()*4).toFixed(1)}" rx="3" fill="url(#${pink?'trailP':'trail'})" opacity="${(.35+rnd()*.5).toFixed(2)}"/>`}
-$('#streaks').innerHTML=`<g class="streak">${st}</g><g class="streak" transform="translate(1240 0)">${st}</g>`;
-const fun=[['Contatos',100,'#9fd8cf'],['Propostas',72,'#9fd8cf'],['Negociação',48,'#9fd8cf'],['Fechados',30,'#C6F34A']];
-$('#funnel').innerHTML=fun.map((f,i)=>`<rect x="36" y="${100+i*44}" width="${(f[1]*2.6).toFixed(0)}" height="30" rx="8" fill="${f[2]}" opacity="${i==3?1:.85-i*.15}"/><text x="48" y="${120+i*44}" fill="#103B43" font-size="13" font-weight="600" font-family="Inter,sans-serif">${f[0]}</text>`).join('');
-const vis=[['09:00','Mercado Sol'],['11:30','Padaria Lua'],['15:00','Loja Centro']];
-$('#visits').innerHTML=vis.map((v,i)=>`<g transform="translate(16 ${50+i*38})"><rect width="138" height="30" rx="8" fill="#1a5560"/><text x="10" y="20" fill="#C6F34A" font-size="12" font-weight="600" font-family="Inter,sans-serif">${v[0]}</text><text x="52" y="20" fill="#fff" font-size="12" font-family="Inter,sans-serif">${v[1]}</text></g>`).join('');
-/* formulário */
 const f=$('#f');
 f.addEventListener('submit',e=>{
  e.preventDefault();
- const nome=$('#nome').value.trim(),email=$('#email').value.trim();
- const ints=[...f.querySelectorAll('input[name=int]:checked')].map(c=>opts.find(o=>o[0]==c.value)[1]);
- const err=$('#err');
+ const nome=$('#nome').value.trim(),email=$('#email').value.trim(),err=$('#err');
  if(!nome){err.textContent='Informe seu nome.';$('#nome').focus();return}
  if(!/^\S+@\S+\.\S+$/.test(email)){err.textContent='Informe um e-mail válido.';$('#email').focus();return}
  err.textContent='';
- const linhas=[`Nome: ${nome}`,`Empresa: ${$('#empresa').value.trim()||'-'}`,`E-mail: ${email}`,`WhatsApp: ${$('#whats').value.trim()||'-'}`,`Interesse: ${ints.join(', ')||'-'}`,`Necessidade: ${$('#msg').value.trim()||'-'}`];
+ const ints=[...f.querySelectorAll('input[name=int]:checked')].map(c=>opts.find(o=>o[0]==c.value)[1]);
+ const linhas=[`Nome: ${nome}`,`Empresa: ${$('#empresa').value.trim()||'-'}`,`E-mail: ${email}`,`WhatsApp: ${$('#whats').value.trim()||'-'}`,`Interesse: ${ints.join(', ')||'-'}`,`Mensagem: ${$('#msg').value.trim()||'-'}`];
  $('#sum').textContent=linhas.join('\n');
  $('#mail').href='mailto:contato@fastsolutionapp.com.br?subject='+encodeURIComponent('Pedido de orçamento - '+nome)+'&body='+encodeURIComponent(linhas.join('\n'));
  $('#done').classList.add('on');
  $('#done').scrollIntoView({block:'nearest'});
 });
-$('#copy').addEventListener('click',async()=>{const b=$('#copy');try{await navigator.clipboard.writeText($('#sum').textContent);b.textContent='Copiado'}catch(_){b.textContent='Selecione o texto e copie'}});
+$('#copy').addEventListener('click',async()=>{const b=$('#copy');try{await navigator.clipboard.writeText($('#sum').textContent);b.textContent='Copiado'}catch(_){b.textContent='Selecione e copie'}});
 $('#yr').textContent=new Date().getFullYear();
 }
 </script>
