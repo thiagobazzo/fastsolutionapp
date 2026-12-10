@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FastSolutionApp | Tecnologia sob medida</title>
-<meta name="claude:search" content="Site institucional da FastSolutionApp, empresa de soluções tecnológicas rápidas e 100% personalizáveis. Apresenta três produtos em desenvolvimento: robô de vendas e atendimento, força de vendas e app de receitas de drinks com IA, além do processo de trabalho e um formulário de orçamento. Visual em verde-petróleo e verde-limão com rastros de velocidade, estilo landing page de software.">
+<meta name="claude:search" content="Site institucional da FastSolutionApp, empresa de tecnologia sob medida. Apresenta o Robô de Vendas e Atendimento e a Força de Vendas, um case do robô em desenvolvimento, o processo de trabalho e um formulário de orçamento. Visual em verde-petróleo e verde-limão, estilo landing page de software.">
 <link rel="icon" type="image/svg+xml" href="assets/Favicon-64.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/Favicon-32.png">
 <link rel="apple-touch-icon" href="assets/Favicon-64.png">
-<meta name="description" content="FastSolutionApp: tecnologia sob medida. Vendas, atendimento e aplicativos com IA, com entrega rápida e 100% personalizáveis.">
+<meta name="description" content="FastSolutionApp: tecnologia sob medida. Robôs de vendas e atendimento, força de vendas e sistemas sob medida, com entrega rápida e 100% personalizáveis.">
 <meta property="og:title" content="FastSolutionApp | Tecnologia sob medida">
-<meta property="og:description" content="Vendas, atendimento e aplicativos com IA, com entrega rápida e 100% personalizáveis.">
+<meta property="og:description" content="Robôs de vendas e atendimento, força de vendas e sistemas sob medida, com entrega rápida e 100% personalizáveis.">
 <meta property="og:image" content="https://fastsolutionapp.com.br/assets/Compartilhamento.png">
 <meta property="og:url" content="https://fastsolutionapp.com.br/">
 <meta property="og:type" content="website">
@@ -21,7 +21,7 @@
 <style>
 /* VOICE occasion: site de empresa de tecnologia, confiante e direto
    IDEA um painel de lançamento: produtos saindo em alta velocidade, rastros de luz
-   PICTURE três telas (chat do robô, painel de vendas, receita de drink) avançando sobre rastros de velocidade
+   PICTURE chat do robô, painel de vendas e aviso de lead encaminhado avançando sobre rastros de velocidade
    COLOUR mar profundo #103B43, céu #9fd8cf, branco, rosa sinal #C6F34A
    TYPE Inter (marca)
    LAYOUT laptop: título no alto à esquerda, cena larga embaixo; celular: título, cena, botões */
@@ -67,7 +67,7 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12
 .light{background:var(--paper);color:light-dark(#103B43,#fff)}
 .light .lead{color:light-dark(#3d5a5f,#c5d6d3)}
 .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:40px}
-.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .card{background:light-dark(#fff,#103B43);border:1px solid light-dark(#d3ddd6,#1f5a64);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .card .art{height:190px;background:var(--bg);position:relative}
 .card .art svg{position:absolute;inset:0;width:100%;height:100%}
@@ -79,6 +79,14 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12
 .card li::before{content:"";flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:var(--pink);transform:rotate(45deg)}
 .card .btn{margin-top:auto;align-self:flex-start}
 .card .btn.sec{border-color:light-dark(#103B43,#9fd8cf);color:light-dark(#103B43,#9fd8cf)}
+.case{background:var(--deep)}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cgrid>div{background:var(--panel);border-radius:16px;padding:24px;display:grid;gap:10px;align-content:start}
+.cgrid p,.cgrid li{color:var(--soft);font-size:16px}
+.cgrid ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.cstat{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px;padding:20px 24px;border:1px solid var(--line);border-radius:16px}
+.cstat p{flex:1 1 280px;color:var(--soft)}
+.cstat .tag{background:#24525a;color:#C6F34A}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative;margin-top:8px}
 .step{padding:28px 24px 0 0;position:relative}
 .step::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--sky),color-mix(in srgb,var(--sky) 25%,transparent))}
@@ -109,7 +117,7 @@ textarea{min-height:120px;resize:vertical}
 footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);font-size:15px;color:var(--soft)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
 @media(max-width:900px){.prods{grid-template-columns:minmax(0,1fr)}.card{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.card .art{height:auto;min-height:220px}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}.contact .grid,.head{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:720px){.hero .top{grid-template-columns:minmax(0,1fr)}.diff{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.hero .top{grid-template-columns:minmax(0,1fr)}.diff,.cgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.links{display:none}.card{display:flex}.card .art{height:180px;min-height:0}.steps{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.scene{height:300px}}
 </style>
 </head>
@@ -119,7 +127,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
     <svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#C6F34A" d="M23 0H65V26Q65 31 60 31H49Q43 31 43 37V56Q43 61 38 61H24Q18 61 18 67V99Q0 96 0 77V23Q0 0 23 0Z"/><path fill="#F4F7F2" d="M73 0H77Q100 0 100 23V77Q100 100 77 100H26V74Q26 69 31 69H45Q51 69 51 63V44Q51 39 56 39H67Q73 39 73 33Z"/></svg>
     FastSolutionApp
   </a>
-  <div class="links"><a href="#produtos">Produtos</a><a href="#como">Como trabalhamos</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a></div>
+  <div class="links"><a href="#produtos">Produtos</a><a href="#case">Case</a><a href="#como">Como trabalhamos</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a></div>
   <a class="btn pri sm" href="#contato">Pedir orçamento</a>
 </div></nav>
 
@@ -177,22 +185,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
           <rect x="98" y="218" width="88" height="28" rx="14" fill="none" stroke="#103B43"/><text x="108" y="237" fill="#103B43">Falar c/ time</text>
         </g>
       </g>
-      <!-- celular drinks -->
-      <g transform="translate(900 100)">
-        <ellipse cx="100" cy="300" rx="104" ry="12" fill="#071c1f" opacity=".7"/>
-        <rect width="200" height="290" rx="30" fill="#0a2529"/>
-        <rect x="10" y="10" width="180" height="270" rx="22" fill="#0d3238"/>
-        <circle cx="100" cy="98" r="62" fill="#C6F34A" opacity=".18"/>
-        <path d="M66 62h68l-26 52v34h18v8H74v-8h18v-34z" fill="#9fd8cf" opacity=".35"/>
-        <path d="M74 70h52l-20 40H94z" fill="#C6F34A"/>
-        <circle cx="122" cy="62" r="10" fill="#ffd166"/><path d="M132 40 112 78" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-        <g font-family="Inter,sans-serif">
-          <text x="24" y="190" fill="#fff" font-size="16" font-weight="800">Sugestão da IA</text>
-          <text x="24" y="210" fill="#C6F34A" font-size="12">Com o que você tem em casa</text>
-          <rect x="24" y="224" width="58" height="24" rx="12" fill="#1b5662"/><text x="34" y="240" fill="#fff" font-size="11">limão</text>
-          <rect x="88" y="224" width="78" height="24" rx="12" fill="#1b5662"/><text x="98" y="240" fill="#fff" font-size="11">maracujá</text>
-          <rect x="24" y="254" width="62" height="18" rx="9" fill="none"/>
-        </g>
+      <!-- aviso de passagem robô -> vendedor -->
+      <g transform="translate(905 150)" font-family="Inter,sans-serif">
+        <ellipse cx="110" cy="214" rx="112" ry="10" fill="#071c1f" opacity=".7"/>
+        <rect width="220" height="200" rx="18" fill="#F4F7F2"/>
+        <rect width="220" height="52" rx="18" fill="#C6F34A"/><rect y="34" width="220" height="18" fill="#C6F34A"/>
+        <text x="18" y="32" fill="#103B43" font-size="14" font-weight="800">Lead qualificado</text>
+        <text x="18" y="80" fill="#3d5a5f" font-size="12">Robô de atendimento</text>
+        <text x="18" y="100" fill="#103B43" font-size="14" font-weight="600">Pedido de catálogo</text>
+        <text x="18" y="118" fill="#103B43" font-size="14" font-weight="600">+ entrega no mesmo dia</text>
+        <path d="M18 136h184" stroke="#d3ddd6"/>
+        <text x="18" y="160" fill="#3d5a5f" font-size="12">Encaminhado para</text>
+        <text x="18" y="180" fill="#103B43" font-size="14" font-weight="800">Equipe de vendas</text>
+        <circle cx="190" cy="174" r="12" fill="#103B43"/><path d="M184 174h12m-5-5 5 5-5 5" stroke="#C6F34A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
     </svg>
   </div>
@@ -201,9 +206,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 <section class="band light" id="produtos"><div class="wrap">
   <div class="head">
     <h2>Nossos produtos</h2>
-    <p class="lead">Soluções prontas para adaptar ao seu negócio. Os três produtos estão em desenvolvimento ativo e podem ser personalizados desde já para a sua empresa.</p>
+    <p class="lead">Soluções prontas para adaptar ao seu negócio. Os dois produtos estão em desenvolvimento ativo e podem ser personalizados desde já para a sua empresa.</p>
   </div>
   <div class="prods" id="prods"></div>
+</div></section>
+
+<section class="band case" id="case"><div class="wrap">
+  <div class="head">
+    <h2>Case: nosso robô de atendimento</h2>
+    <p class="lead">Estamos construindo o nosso próprio Robô de Vendas e Atendimento com o mesmo método que usamos para clientes. Ele é o nosso case: você acompanha cada etapa até a operação.</p>
+  </div>
+  <div class="cgrid">
+    <div><h3>O desafio</h3><p>Clientes chegam a qualquer hora pelo WhatsApp e outros canais. Responder rápido, com a linguagem da marca, sem deixar nenhuma venda escapar, exige gente disponível o tempo todo.</p></div>
+    <div><h3>A solução</h3><p>Um robô treinado com o catálogo e as regras da empresa, que tira dúvidas, apresenta produtos, qualifica o interesse e passa a conversa para o vendedor certo, com o resumo pronto.</p></div>
+    <div><h3>O que vamos medir</h3><ul><li>Tempo até a primeira resposta</li><li>Conversas resolvidas sem atendente</li><li>Leads encaminhados para vendas</li></ul></div>
+  </div>
+  <div class="cstat"><span class="tag">Case em andamento</span><p>O robô está em desenvolvimento. Vamos publicar aqui os resultados reais assim que ele entrar em operação.</p><a class="btn pri sm" href="#contato" data-p="robo">Quero um robô assim</a></div>
 </div></section>
 
 <section class="band" id="como"><div class="wrap">
@@ -238,11 +256,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
     <p class="err" id="err" role="alert"></p>
     <button class="btn pri" type="submit">Enviar pedido de orçamento</button>
     <div class="done" id="done" aria-live="polite">
-      <h3>Pedido montado</h3>
+      <h3>Quase lá: envie o seu pedido</h3>
       <pre id="sum"></pre>
-      <button class="btn sec sm" type="button" id="copy">Copiar resumo</button>
+      <div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn pri sm" id="mail" href="mailto:contato@fastsolutionapp.com.br">Enviar por e-mail</a><button class="btn sec sm" type="button" id="copy">Copiar resumo</button></div>
+      <p class="note">Se o e-mail não abrir, copie o resumo e envie para contato@fastsolutionapp.com.br.</p>
     </div>
-    <p class="note">Versão de prévia: o envio automático ainda será conectado ao e-mail ou WhatsApp da empresa.</p>
+    <p class="note">Ou escreva direto para <a href="mailto:contato@fastsolutionapp.com.br">contato@fastsolutionapp.com.br</a>.</p>
   </form>
 </div></section>
 
@@ -255,13 +274,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 {
 const prods=[
  {id:'robo',name:'Robô de Vendas e Atendimento',txt:'Um assistente que conversa com seus clientes a qualquer hora, tira dúvidas, apresenta produtos e encaminha a venda para o seu time no momento certo.',items:['Atendimento automático 24 horas','Respostas treinadas com a linguagem da sua marca','Passa a conversa para um atendente quando precisa','Integração com seus canais de mensagem'],art:'bot'},
- {id:'forca',name:'Força de Vendas',txt:'Organize a equipe comercial em um só lugar: clientes, visitas, pedidos e metas, no escritório ou na rua, pelo celular.',items:['Carteira de clientes e histórico de cada conta','Agenda de visitas e rotas','Pedidos lançados direto do celular','Acompanhamento do funil e das metas'],art:'sales'},
- {id:'drinks',name:'App de Drinks com IA',txt:'Um aplicativo de receitas de drinks que usa inteligência artificial para sugerir combinações a partir dos ingredientes que a pessoa tem.',items:['Sugestões de receitas criadas pela IA','Busca por ingrediente, sabor e ocasião','Passo a passo claro para preparar','Favoritos e coleções pessoais'],art:'drink'}
+ {id:'forca',name:'Força de Vendas',txt:'Organize a equipe comercial em um só lugar: clientes, visitas, pedidos e metas, no escritório ou na rua, pelo celular.',items:['Carteira de clientes e histórico de cada conta','Agenda de visitas e rotas','Pedidos lançados direto do celular','Acompanhamento do funil e das metas'],art:'sales'}
 ];
 const arts={
  bot:'<svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice"><circle cx="200" cy="95" r="70" fill="#1a5560"/><rect x="150" y="62" width="100" height="74" rx="22" fill="#9fd8cf"/><rect x="164" y="80" width="72" height="34" rx="12" fill="#103B43"/><circle cx="184" cy="97" r="7" fill="#C6F34A"/><circle cx="216" cy="97" r="7" fill="#C6F34A"/><path d="M200 62V44" stroke="#9fd8cf" stroke-width="5" stroke-linecap="round"/><circle cx="200" cy="40" r="7" fill="#C6F34A"/><rect x="268" y="52" width="86" height="30" rx="12" fill="#fff"/><path d="M280 67h60" stroke="#103B43" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 6"/><rect x="46" y="110" width="86" height="30" rx="12" fill="#C6F34A"/><path d="M58 125h60" stroke="#103B43" stroke-width="4" stroke-linecap="round" stroke-dasharray="20 6"/></svg>',
- sales:'<svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice"><g fill="#1a5560"><rect x="70" y="120" width="44" height="50" rx="6"/><rect x="130" y="96" width="44" height="74" rx="6"/><rect x="190" y="70" width="44" height="100" rx="6"/></g><rect x="250" y="40" width="44" height="130" rx="6" fill="#9fd8cf"/><path d="M70 110 152 84l60-26 60-30" fill="none" stroke="#C6F34A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="272" cy="28" r="9" fill="#C6F34A"/><path d="M320 60c0-14 22-14 22 0 0 14-11 26-11 26s-11-12-11-26z" fill="#fff"/><circle cx="331" cy="60" r="4" fill="#103B43"/></svg>',
- drink:'<svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice"><rect width="400" height="190" fill="#0d3238"/><circle cx="200" cy="80" r="64" fill="#C6F34A" opacity=".2"/><path d="M152 40h96l-38 66v46h26v10h-72v-10h26v-46z" fill="#9fd8cf" opacity=".35"/><path d="M164 50h72l-28 50h-16z" fill="#C6F34A"/><circle cx="236" cy="42" r="13" fill="#ffd166"/><path d="M252 14 222 72" stroke="#fff" stroke-width="4" stroke-linecap="round"/><g fill="#fff"><path d="M300 50l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/><path d="M104 100l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g></svg>'
+ sales:'<svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice"><g fill="#1a5560"><rect x="70" y="120" width="44" height="50" rx="6"/><rect x="130" y="96" width="44" height="74" rx="6"/><rect x="190" y="70" width="44" height="100" rx="6"/></g><rect x="250" y="40" width="44" height="130" rx="6" fill="#9fd8cf"/><path d="M70 110 152 84l60-26 60-30" fill="none" stroke="#C6F34A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="272" cy="28" r="9" fill="#C6F34A"/><path d="M320 60c0-14 22-14 22 0 0 14-11 26-11 26s-11-12-11-26z" fill="#fff"/><circle cx="331" cy="60" r="4" fill="#103B43"/></svg>'
 };
 const steps=[
  ['Conversa','Entendemos o seu negócio, o problema e o que precisa estar pronto primeiro.'],
@@ -303,6 +320,7 @@ f.addEventListener('submit',e=>{
  err.textContent='';
  const linhas=[`Nome: ${nome}`,`Empresa: ${$('#empresa').value.trim()||'-'}`,`E-mail: ${email}`,`WhatsApp: ${$('#whats').value.trim()||'-'}`,`Interesse: ${ints.join(', ')||'-'}`,`Necessidade: ${$('#msg').value.trim()||'-'}`];
  $('#sum').textContent=linhas.join('\n');
+ $('#mail').href='mailto:contato@fastsolutionapp.com.br?subject='+encodeURIComponent('Pedido de orçamento - '+nome)+'&body='+encodeURIComponent(linhas.join('\n'));
  $('#done').classList.add('on');
  $('#done').scrollIntoView({block:'nearest'});
 });
