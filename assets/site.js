@@ -31,6 +31,7 @@ if(f){
   const linhas=['Nome: '+nome,'Empresa: '+($('#empresa').value.trim()||'-'),'E-mail: '+email,'WhatsApp: '+($('#whats').value.trim()||'-'),'Interesse: '+(ints.join(', ')||'-'),'Mensagem: '+($('#msg').value.trim()||'-')];
   $('#sum').textContent=linhas.join('\n');
   $('#mail').href='mailto:contato@fastsolutionapp.com.br?subject='+encodeURIComponent('Pedido de orçamento - '+nome)+'&body='+encodeURIComponent(linhas.join('\n'));
+  $('#wamsg').href='https://wa.me/5515996693706?text='+encodeURIComponent('Olá! Pedido de orçamento pelo site:\n'+linhas.join('\n'));
   $('#done').classList.add('on');
   $('#done').scrollIntoView({block:'nearest'});
  });
