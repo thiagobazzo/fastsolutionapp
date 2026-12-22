@@ -140,7 +140,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 .wa-btn svg{width:22px;height:22px}
 @media(prefers-reduced-motion:reduce){.wa{transition:none}}
 /* quatro produtos */
-.fn{display:block;color:var(--mute);font-size:16px}
 .linha{padding-bottom:clamp(56px,7vw,96px);padding-top:clamp(56px,7vw,96px)}
 .linha h2{margin-bottom:clamp(28px,4vw,48px)}
 .pcards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
@@ -148,12 +147,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 .pcard:hover{transform:translateY(-4px)}
 .ic{width:56px;height:56px;border-radius:16px;background:var(--lime);display:grid;place-items:center;flex:none}
 .ic svg{width:28px;height:28px}
-.pcard .fn{margin-top:32px}
-.pcard h3{font-size:26px;margin-top:4px}
+.pcard h3{font-size:25px;margin-top:32px}
 .pcard p{color:var(--mute);margin-top:12px}
 .pcard .soon{margin-top:auto;padding-top:16px}
 .prod{scroll-margin-top:96px;grid-template-rows:auto auto auto 1fr auto auto}
-.prod h2{font-size:clamp(34px,3.6vw,46px);margin-top:4px}
+.prod h2{font-size:clamp(34px,3.6vw,46px)}
 .prod .fr{color:var(--ink);font-size:21px;line-height:1.35}
 .mais{margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
 .mais article{display:flex;align-items:center;gap:20px;padding:24px 0;border-bottom:1px solid var(--line)}
@@ -174,5 +172,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 .texto mark{background:var(--lime);color:var(--teal);padding:0 4px}
 @media(max-width:1000px){.pcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.mais article{flex-wrap:wrap}.mais article>div:not(.ic){flex:1 1 60%}}
-@media(max-width:520px){.pcards{grid-template-columns:minmax(0,1fr)}.pcard .fn{margin-top:20px}footer .wrap{padding-right:88px}}
+@media(max-width:520px){.pcards{grid-template-columns:minmax(0,1fr)}.pcard h3{margin-top:20px}footer .wrap{padding-right:88px}}
 @media(prefers-reduced-motion:reduce){.pcard{transition:none}}
+body:has(.demo) .wa{display:none}
