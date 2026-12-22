@@ -24,7 +24,7 @@
 <nav><div class="wrap">
   <a class="logo" href="index.html" aria-label="FastSolutionApp, início"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#C6F34A" d="M23 0H65V26Q65 31 60 31H49Q43 31 43 37V56Q43 61 38 61H24Q18 61 18 67V99Q0 96 0 77V23Q0 0 23 0Z"/><path fill="currentColor" d="M73 0H77Q100 0 100 23V77Q100 100 77 100H26V74Q26 69 31 69H45Q51 69 51 63V44Q51 39 56 39H67Q73 39 73 33Z"/></svg>FastSolutionApp</a>
   <div class="links"><a href="produtos.html">Produtos</a><a href="case.html">Case</a><a href="metodo.html">Método</a></div>
-  <a class="btn pri sm" href="contato.html">Orçamento</a>
+  <a class="btn pri sm" href="demo/">Demonstração</a>
 </div></nav>
 <main>
 <section class="contact" style="padding-top:clamp(48px,7vw,104px)"><div class="wrap">
@@ -45,12 +45,16 @@
       <label for="whats">WhatsApp<input id="whats" name="whats" type="tel" autocomplete="tel"></label>
     </div>
     <fieldset><legend>Interesse</legend><div class="chips">
-      <label><input type="checkbox" name="int" value="Robô de Vendas e Atendimento" id="int-robo">Robô de Vendas e Atendimento</label>
-      <label><input type="checkbox" name="int" value="Força de Vendas" id="int-forca">Força de Vendas</label>
+      <label><input type="checkbox" name="int" value="FastCloser (robô de vendas)" id="int-vendas">FastCloser (robô de vendas)</label>
+      <label><input type="checkbox" name="int" value="FastDesk (robô de atendimento)" id="int-atendimento">FastDesk (robô de atendimento)</label>
+      <label><input type="checkbox" name="int" value="FastBooking (agendador de horários)" id="int-agenda">FastBooking (agendador de horários)</label>
+      <label><input type="checkbox" name="int" value="FastLink (API gateway)" id="int-api">FastLink (API gateway)</label>
+      <label><input type="checkbox" name="int" value="FastSales (força de vendas)" id="int-forca">FastSales (força de vendas)</label>
       <label><input type="checkbox" name="int" value="Sistema sob medida" id="int-outro">Sistema sob medida</label>
     </div></fieldset>
     <label for="msg">Mensagem<textarea id="msg" name="msg"></textarea></label>
     <p class="err" id="err" role="alert"></p>
+    <p class="aviso">Usamos seus dados só para responder ao pedido. Veja a <a href="privacidade/">política de privacidade</a>.</p>
     <div><button class="btn pri" type="submit">Enviar pedido</button></div>
     <div class="done" id="done" aria-live="polite">
       <h3>Quase lá: envie o seu pedido</h3>
@@ -61,7 +65,7 @@
 </div></section>
 </main>
 <footer><div class="wrap">
-  <span>FastSolutionApp · Tecnologia sob medida</span>
+  <span>FastSolutionApp · <a href="produtos.html">Produtos</a> · <a href="privacidade/">Privacidade</a> · <a href="termos/">Termos de uso</a></span>
   <span><a href="mailto:contato@fastsolutionapp.com.br">contato@fastsolutionapp.com.br</a> · <a href="https://wa.me/5515996693706" target="_blank" rel="noopener">WhatsApp (15) 99669-3706</a> · © <span id="yr"></span></span>
 </div></footer>
 <a class="wa" href="https://wa.me/5515996693706?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20FastSolutionApp." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.6 20.4l1.2-3.9A8.4 8.4 0 1 1 7.7 19.3z"/><path d="M9.1 8.2c-.4 3.2 3.4 7 6.7 6.7l.9-1.5-2.1-1.1-.9.8c-1.1-.5-2.2-1.6-2.7-2.7l.8-.9-1.1-2.1z" fill="currentColor" stroke-width="1"/></svg></a>

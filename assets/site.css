@@ -139,3 +139,40 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 .contact .wa-btn{display:flex;width:max-content;margin-top:28px}
 .wa-btn svg{width:22px;height:22px}
 @media(prefers-reduced-motion:reduce){.wa{transition:none}}
+/* quatro produtos */
+.fn{display:block;color:var(--mute);font-size:16px}
+.linha{padding-bottom:clamp(56px,7vw,96px);padding-top:clamp(56px,7vw,96px)}
+.linha h2{margin-bottom:clamp(28px,4vw,48px)}
+.pcards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;text-decoration:none;transition:transform .2s}
+.pcard:hover{transform:translateY(-4px)}
+.ic{width:56px;height:56px;border-radius:16px;background:var(--lime);display:grid;place-items:center;flex:none}
+.ic svg{width:28px;height:28px}
+.pcard .fn{margin-top:32px}
+.pcard h3{font-size:26px;margin-top:4px}
+.pcard p{color:var(--mute);margin-top:12px}
+.pcard .soon{margin-top:auto;padding-top:16px}
+.prod{scroll-margin-top:96px;grid-template-rows:auto auto auto 1fr auto auto}
+.prod h2{font-size:clamp(34px,3.6vw,46px);margin-top:4px}
+.prod .fr{color:var(--ink);font-size:21px;line-height:1.35}
+.mais{margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.mais article{display:flex;align-items:center;gap:20px;padding:24px 0;border-bottom:1px solid var(--line)}
+.mais article>div:not(.ic){flex:1}
+.mais p{color:var(--mute);margin-top:4px}
+.contact.demo{padding-top:clamp(48px,7vw,104px)}
+.demo h1{font-size:clamp(44px,6vw,80px)}
+.demo .sub{margin-top:24px}
+.demo .btn svg{width:22px;height:22px}
+.passos{margin:36px 0 0;padding:0 0 0 1.3em;display:grid;gap:10px}
+.passos ::marker{font-weight:600}
+.aviso{font-size:14px;color:var(--mute)}
+.texto>*{max-width:44em}
+.texto h2{font-size:26px;font-weight:600;letter-spacing:-.01em;line-height:1.2;margin:48px 0 12px}
+.texto h2:first-child{margin-top:0}
+.texto p+p,.texto ul+p{margin-top:12px}
+.texto ul{margin:8px 0 0;padding-left:1.2em;display:grid;gap:8px}
+.texto mark{background:var(--lime);color:var(--teal);padding:0 4px}
+@media(max-width:1000px){.pcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.mais article{flex-wrap:wrap}.mais article>div:not(.ic){flex:1 1 60%}}
+@media(max-width:520px){.pcards{grid-template-columns:minmax(0,1fr)}.pcard .fn{margin-top:20px}footer .wrap{padding-right:88px}}
+@media(prefers-reduced-motion:reduce){.pcard{transition:none}}

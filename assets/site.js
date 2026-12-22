@@ -8,7 +8,7 @@ document.addEventListener('click',e=>{
  const a=e.target.closest('a');if(!a||!wipe||reduce)return;
  if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target)return;
  const href=a.getAttribute('href')||'';
- if(!/^[\w-]+\.html(\?[^#]*)?$/.test(href))return;
+ if(!/^(\.\.\/)?[\w-]+(\.html|\/)([?#].*)?$/.test(href))return;
  const u=new URL(a.href,location.href);
  if(u.pathname===location.pathname&&u.search===location.search)return;
  e.preventDefault();
@@ -20,7 +20,7 @@ addEventListener('pageshow',ev=>{if(ev.persisted&&wipe)wipe.classList.remove('le
 const f=$('#f');
 if(f){
  const pre=new URLSearchParams(location.search).get('i');
- if(pre){const c=$('#int-'+pre);if(c)c.checked=true}
+ if(pre){const c=document.getElementById('int-'+(pre==='robo'?'vendas':pre));if(c)c.checked=true}
  f.addEventListener('submit',e=>{
   e.preventDefault();
   const nome=$('#nome').value.trim(),email=$('#email').value.trim(),err=$('#err');
@@ -36,5 +36,27 @@ if(f){
   $('#done').scrollIntoView({block:'nearest'});
  });
  $('#copy').addEventListener('click',async()=>{const b=$('#copy');try{await navigator.clipboard.writeText($('#sum').textContent);b.textContent='Copiado'}catch(_){b.textContent='Selecione e copie'}});
+}
+/* demonstração: abre o WhatsApp com o pedido pronto. ?p=vendas marca o produto; ?post=05 diz de qual post veio */
+const d=$('#d');
+if(d){
+ const q=new URLSearchParams(location.search);
+ const m=document.getElementById('ver-'+q.get('p'));if(m)m.checked=true;
+ const post=(q.get('post')||'').replace(/\D/g,'').slice(0,3);
+ d.addEventListener('submit',e=>{
+  e.preventDefault();
+  const nome=$('#dnome').value.trim(),empresa=$('#dempresa').value.trim();
+  const v=n=>(d.querySelector('input[name='+n+']:checked')||{}).value;
+  if(!nome){$('#derr').textContent='Informe seu nome.';$('#dnome').focus();return}
+  $('#derr').textContent='';
+  const l=['Olá! Quero uma demonstração.','Nome: '+nome];
+  if(empresa)l.push('Empresa: '+empresa);
+  if(v('ver'))l.push('Quero ver: '+v('ver'));
+  if(v('para'))l.push('Vendo para: '+v('para'));
+  l.push(post?'Vim do Instagram (post '+post+')':'Vim pelo site');
+  const a=$('#dlink');a.href='https://wa.me/5515996693706?text='+encodeURIComponent(l.join('\n'));
+  $('#dalt').hidden=false;
+  a.click();
+ });
 }
 }
